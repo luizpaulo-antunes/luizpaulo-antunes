@@ -1,55 +1,22 @@
-<p align="center">
-  <img src="./assets/profile-banner.svg" alt="Luiz Paulo Antunes — AI Quality, LLM Evaluation and Test Automation" width="100%" />
-</p>
+# Luiz Paulo Antunes
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/luiz-paulo-antunes-43116a23/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin" alt="Connect on LinkedIn" /></a>
-  <a href="https://github.com/luizpaulo-antunes?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Projects-181717?style=flat-square&logo=github" alt="View GitHub projects" /></a>
-  <img src="https://img.shields.io/badge/Remote-Open_to_opportunities-16A34A?style=flat-square" alt="Open to remote opportunities" />
-</p>
+I'm a **Senior QA Engineer** in João Pessoa, Brazil. I've spent 10+ years testing software, building automation and leading QA teams. I'm open to remote Senior QA and SDET roles, and to consulting on AI quality. [Connect on LinkedIn](https://www.linkedin.com/in/luiz-paulo-antunes-43116a23/)
 
-## Building evidence for reliable AI systems
+![Light crossing a stack of etched glass plates](assets/quality-trace.webp)
 
-I am a **Senior QA Engineer focused on AI Quality** with 10+ years of experience in software quality, test automation, and technical QA leadership. I am based in Brazil and open to remote opportunities with international teams.
+## What I test
 
-My current work is about one question: **what evidence should be required before an AI agent is released?** I build practical examples that make agent behavior observable and testable across APIs, contracts, RAG, MCP tools, security boundaries, evaluations, and CI.
+At **Maitha Tech**, I build Playwright and TypeScript tests for an enterprise AI agent platform. A response can sound right even when the agent calls the wrong tool. I check the tool call, its permissions and the result the user sees. Our API, contract and end-to-end tests run in GitLab CI and help the team decide when a release is ready.
 
-### Featured engineering work
+Earlier, as **QA Test Lead at Hospital Israelita Albert Einstein**, I led large-scale performance tests and reported which hospital workflows were affected when systems slowed down.
 
-| Project | What it demonstrates |
-| --- | --- |
-| [**Agent Release Gate Platform**](https://github.com/luizpaulo-antunes/agent-release-gate-platform) | An integrated release gate for RAG agents and MCP tools: runtime contracts, RBAC, tenant isolation, adversarial evaluations, baseline regression checks, GitHub Actions, and redacted OpenTelemetry traces. |
-| [**LLM Agent Evaluation Lab**](https://github.com/luizpaulo-antunes/llm-agent-evaluation-lab) | Versioned behavioral evaluation, safety checks, latency and cost signals, redacted observability, and repeatable CI. |
-| [**Secure MCP Gateway Lab**](https://github.com/luizpaulo-antunes/secure-mcp-gateway-lab) | Authentication, least-privilege authorization, rate limiting, redacted audit events, and real MCP integration tests. |
-| [**MCP Agent Quality Lab**](https://github.com/luizpaulo-antunes/mcp-agent-quality-lab) | API, contract, E2E, and behavioral testing for an agent that uses MCP tools, including grounding, privacy, and safe failures. |
+## Selected work
 
-The projects form a progression from isolated quality signals to an enforceable release decision:
+These public labs use synthetic examples. The first two show how I approach a release decision and how I turn a user journey into a test.
 
-```text
-agent evaluation and observability
-            +
-secure MCP execution boundaries
-            +
-layered API, contract, and behavioral tests
-            |
-            v
-baseline-aware CI release gate
-```
+- **Agent Release Gate Platform.** Eight scenarios exercise tool selection, grounding and access boundaries. The gate compares the run with a baseline using a deterministic agent. [Read the sample release report](https://github.com/luizpaulo-antunes/agent-release-gate-platform/blob/main/reports/example.md) · [Inspect the CI workflow](https://github.com/luizpaulo-antunes/agent-release-gate-platform/actions/workflows/quality-gate.yml)
+- **MCP Agent Quality Lab.** Follow a support conversation through the browser and see what the Playwright test actually asserts. [Read the end-to-end test](https://github.com/luizpaulo-antunes/mcp-agent-quality-lab/blob/main/tests/e2e/support-chat.e2e.spec.ts)
+- **LLM Agent Evaluation Lab.** Run versioned cases and inspect how the evaluator records behavior, latency and estimated cost. [Explore the evaluation lab](https://github.com/luizpaulo-antunes/llm-agent-evaluation-lab)
+- **Secure MCP Gateway Lab.** See how an MCP client exercises tool permissions over HTTP. [Read the integration tests](https://github.com/luizpaulo-antunes/secure-mcp-gateway-lab/blob/main/tests/mcp.integration.spec.ts)
 
-### What I bring to a team
-
-- AI-agent and LLM evaluation strategies that produce diagnosable release signals
-- RAG relevance, groundedness, citation, and safe-failure testing
-- MCP authentication, authorization, contract, and tenant-isolation validation
-- TypeScript automation across API, integration, E2E, and behavioral layers
-- CI quality gates, regression baselines, and privacy-aware observability
-
-### Core stack
-
-`TypeScript` · `Node.js` · `Playwright` · `MCP` · `LLM Evals` · `RAG` · `OpenAPI` · `AJV` · `OpenTelemetry` · `GitHub Actions`
-
-### Let’s talk
-
-I am open to remote **Senior QA, SDET, Test Automation, and AI Quality Engineering** roles, as well as focused consulting work around agent evaluation and MCP quality.
-
-For opportunities or technical conversations, [contact me on LinkedIn](https://www.linkedin.com/in/luiz-paulo-antunes-43116a23/).
+I also build tools I use myself. **Minhas Vagas** is a Portuguese-language PWA I built to track applications, compare job requirements with a résumé and plan follow-ups. [Open the app](https://luizpaulo-antunes.github.io/rastreador-de-vagas/) · [Explore the code](https://github.com/luizpaulo-antunes/rastreador-de-vagas)
