@@ -1,6 +1,6 @@
 # Luiz Paulo Antunes
 
-I'm a **Senior QA Engineer** in João Pessoa, Brazil. I've spent 10+ years testing software, building automation and leading QA teams. I'm open to remote Senior QA and SDET roles, and to consulting on AI quality. [Connect on LinkedIn](https://www.linkedin.com/in/luiz-paulo-antunes-43116a23/)
+I'm a **Senior QA Engineer** in João Pessoa, Brazil. I have 10+ years of experience testing software and leading QA teams. Today I use Playwright and TypeScript to test how AI agents behave in enterprise workflows. I'm open to remote Senior QA and SDET roles, and to consulting on AI quality. [Connect on LinkedIn](https://www.linkedin.com/in/luiz-paulo-antunes-43116a23/)
 
 ![Light crossing a stack of etched glass plates](assets/quality-trace.webp)
 
@@ -10,9 +10,19 @@ At **Maitha Tech**, I build Playwright and TypeScript tests for an enterprise AI
 
 Earlier, as **QA Test Lead at Hospital Israelita Albert Einstein**, I led large-scale performance tests and reported which hospital workflows were affected when systems slowed down.
 
-## Selected work
+## Open source contributions
 
-These public labs use synthetic examples. The first two show how I approach a release decision and how I turn a user journey into a test.
+**SQLFluff · Merged.** I fixed three cases where SQLFluff rejected valid SQL and added regression tests for each dialect.
+
+- **Databricks.** An `AUTO CDC` flow could sequence changes by one column, but parsing failed when the sequence used `STRUCT(...)` to combine columns. [Databricks fix #9548](https://github.com/sqlfluff/sqlfluff/pull/9548)
+- **DuckDB.** I added support for `RESET VARIABLE`, including quoted variable names, while preserving how the parser handles configuration resets. [DuckDB fix #9549](https://github.com/sqlfluff/sqlfluff/pull/9549)
+- **ClickHouse.** I added support for `SYSTEM FLUSH LOGS` and covered variants that specify a cluster or multiple log tables. [ClickHouse fix #9550](https://github.com/sqlfluff/sqlfluff/pull/9550)
+
+**Mermaid Live Editor · Open pull requests.** I wrote Playwright tests for two recovery paths: restoring a deleted diagram from a downloaded backup and getting the preview back after fixing a syntax error without reloading the editor. [Backup and restore #2161](https://github.com/mermaid-js/mermaid-live-editor/pull/2161) · [Preview recovery #2162](https://github.com/mermaid-js/mermaid-live-editor/pull/2162)
+
+## Selected projects
+
+I use synthetic scenarios in these public labs to show the tests I write and the evidence I use to make release decisions.
 
 - **Agent Release Gate Platform.** Eight scenarios exercise tool selection, grounding and access boundaries. The gate compares the run with a baseline using a deterministic agent. [Read the sample release report](https://github.com/luizpaulo-antunes/agent-release-gate-platform/blob/main/reports/example.md) · [Inspect the CI workflow](https://github.com/luizpaulo-antunes/agent-release-gate-platform/actions/workflows/quality-gate.yml)
 - **MCP Agent Quality Lab.** Follow a support conversation through the browser and see what the Playwright test actually asserts. [Read the end-to-end test](https://github.com/luizpaulo-antunes/mcp-agent-quality-lab/blob/main/tests/e2e/support-chat.e2e.spec.ts)
